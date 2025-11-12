@@ -2,7 +2,7 @@ Hi there 👋
 
 # 🫧 **The Particles**
 
-An attempt to build, develop and deliver a system in the domain of insurance business with the architecture of microservices. It is named after the [Standard Model of Elementary Particles](https://en.wikipedia.org/wiki/Standard_Model) which contains a lot of *fancy*, *hard-to-understand-for-normally-functioning-people* and *nobody-care* terminologies (fermion, boson, quark, etc.) 😇
+**The Particles** (`Pars` for short and in Latin 🤔) is an attempt to build, develop and deliver a system in the domain of insurance business with the architecture of microservices. It is named after the [Standard Model of Elementary Particles](https://en.wikipedia.org/wiki/Standard_Model) which contains a lot of *fancy*, *hard-to-understand-for-normally-functioning-people* and *nobody-care* terminologies (fermion, boson, quark, etc.) 😇
 
 ## Stacks
 
